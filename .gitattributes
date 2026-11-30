@@ -1,0 +1,2 @@
+# Preserve imported snapshot bytes across platforms.
+upstream/** -text -whitespace

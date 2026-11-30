@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "imported_on": "2026-11-30",
+  "sources": [
+    {
+      "id": "humanizer-en",
+      "repository": "blader/humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "directory": "upstream/humanizer-en",
+      "license_file": "LICENSE",
+      "upstream_license_api": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+          "git_blob_sha": "625297fb778f32eb39d3a5b97e3e3b611b7304d6",
+          "source_url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "21b8a7319c3b3180c410361a852a54aef641d630b962fe29807e6e98e1b27707",
+          "git_blob_sha": "86dc45f76a5755a85c57013088b38c6dd2e73e18",
+          "source_url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/README.md"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
+          "git_blob_sha": "bc51a89764e96c0178c707a2a7158d8dca4e6920",
+          "source_url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "humanizer-zh",
+      "repository": "op7418/Humanizer-zh",
+      "commit": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "directory": "upstream/humanizer-zh",
+      "license_file": "LICENSE",
+      "upstream_license_api": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "aa00e74769e1b9d8e7fa7094dbfcca9b129a0ded6dce1cf4da050b99146d2fa7",
+          "git_blob_sha": "e43848adc64286ff652e9be646e18ae0606162c7",
+          "source_url": "https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "c4f42c5f590b2845608c3913754e0339db0783481efb6d5ec90144fb721bd1d4",
+          "git_blob_sha": "fc4d0389efd586e4c468bcee1793d060c4ece28c",
+          "source_url": "https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/README.md"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "95627fd4437d886f98032ccc62d79136e6310f1fc04e354bb86431795ff206df",
+          "git_blob_sha": "ef07b54da21a41d4a7e4fe0b0afb928f597eb684",
+          "source_url": "https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "254ac282ea3a224237d7778d1704165f5dd51db29839de6431569435561fd0fe",
+          "git_blob_sha": "0d3baa3141530723c7e1b016c8ffe65f7f8fe3b2",
+          "source_url": "https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "de-ai-taste",
+      "repository": "ruodou233/de-ai-taste",
+      "commit": "fcd0f79d9ded07a20a15d58968ef347b56075bab",
+      "directory": "upstream/de-ai-taste",
+      "license_file": "LICENSE",
+      "upstream_license_api": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "bcf8b7cbf527303190b0022549781e79754ccaea41be10c01ec010f4e744badc",
+          "git_blob_sha": "f6d0c045664c06b2eb9c0aab74120b9338e6ba0b",
+          "source_url": "https://github.com/ruodou233/de-ai-taste/blob/fcd0f79d9ded07a20a15d58968ef347b56075bab/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "6e2bba363f644107e047c6287203aa2be3a1a40e070d64aecfbfc75e3e8e5cd1",
+          "git_blob_sha": "7bbe2c0088d3a76f96b5d0a92aafc3bd774c97cd",
+          "source_url": "https://github.com/ruodou233/de-ai-taste/blob/fcd0f79d9ded07a20a15d58968ef347b56075bab/README.md"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "6fdace7b9846b9f9b55b5d4702eb7eff93572bf31974a7fddcfe69dc1f2d0158",
+          "git_blob_sha": "b5c521199ce5cf96d8b8066f41be8cc4ac949ab3",
+          "source_url": "https://github.com/ruodou233/de-ai-taste/blob/fcd0f79d9ded07a20a15d58968ef347b56075bab/SKILL.md"
+        },
+        {
+          "path": "references/ai-taste-signals.md",
+          "sha256": "f8e41a7e4a16f917699fd99a0de7469940c7562f7d9cabdf800a409fb629114b",
+          "git_blob_sha": "cbd9c5d648616d32ec29e1901dab5bd20f6d9ae9",
+          "source_url": "https://github.com/ruodou233/de-ai-taste/blob/fcd0f79d9ded07a20a15d58968ef347b56075bab/references/ai-taste-signals.md"
+        }
+      ]
+    },
+    {
+      "id": "academic-humanizer",
+      "repository": "AIScientists-Dev/academic-humanizer",
+      "commit": "94b88b23703bed7df507acae7d6d5876209a0cdf",
+      "directory": "upstream/academic-humanizer",
+      "license_file": "LICENSE",
+      "upstream_license_api": "NOASSERTION",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "95201f07cd5d4454f205a53a65337cbe00298a4d21a4e68a1fc516958e7cdaf9",
+          "git_blob_sha": "a4bc177491beda92665d628d86299630ac0abefa",
+          "source_url": "https://github.com/AIScientists-Dev/academic-humanizer/blob/94b88b23703bed7df507acae7d6d5876209a0cdf/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ed40692dbee51ed2f2c53a02c7c34772ce23f94cab2394877544e98c0b445b54",
+          "git_blob_sha": "1de4a538786dd3651acc3c21b6a3bfe2634b8514",
+          "source_url": "https://github.com/AIScientists-Dev/academic-humanizer/blob/94b88b23703bed7df507acae7d6d5876209a0cdf/README.md"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1f4501cb7331cffe9018960f8db045c719eea0658ce04e4af5e273ee59785a9c",
+          "git_blob_sha": "afb7d8da3cba41b47365730ceed40fa5a72d8097",
+          "source_url": "https://github.com/AIScientists-Dev/academic-humanizer/blob/94b88b23703bed7df507acae7d6d5876209a0cdf/SKILL.md"
+        },
+        {
+          "path": "examples/before-after.md",
+          "sha256": "60e73dfa2bab743998af2ed389b9afffa38e2c63e7248fca48bae32a19458a5e",
+          "git_blob_sha": "17643504877d54bbf9f87fa405e6fd87e893dcae",
+          "source_url": "https://github.com/AIScientists-Dev/academic-humanizer/blob/94b88b23703bed7df507acae7d6d5876209a0cdf/examples/before-after.md"
+        }
+      ]
+    },
+    {
+      "id": "voice-humanizer",
+      "repository": "milock/humanizer",
+      "commit": "ec66c203c0400481819fda9cb17a6f1c7977c975",
+      "directory": "upstream/voice-humanizer",
+      "license_file": "LICENSE",
+      "upstream_license_api": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "bd373202709f93936871a06f69163bd3b1500b72d960c53e156094d90ef9034b",
+          "git_blob_sha": "f05f85c03e642cf3b1052af0942bc822fbb3ad64",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "434d80bda19b767e2390202d02c5eb77882aadcdc7b3cb73d6ead40d585ff4f3",
+          "git_blob_sha": "40a69bddffa39342cdeb51ad3a41c320527df18d",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/README.md"
+        },
+        {
+          "path": "ATTRIBUTION.md",
+          "sha256": "600b70673833f4659d1152f4ecb315ed7189b9bbbdc7c742f6649165de05ea0a",
+          "git_blob_sha": "82f9333b2d0157d8ef2e8c8db8be0c4027cccc78",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/ATTRIBUTION.md"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7460163f3f1f5558fb736f7bb3a9a7dfa6599637dcb83effe28bbc325efa901c",
+          "git_blob_sha": "e979b9db6a9eae2c01b3c68cb72d278ec4f89360",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/SKILL.md"
+        },
+        {
+          "path": "references/patterns.md",
+          "sha256": "eb01a5542591aff9e223162de84b46e22269d44f4364e8f622c6180408b82829",
+          "git_blob_sha": "ead4b79fb12fc30c9dfea397b6965cadd4e2dc0c",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/references/patterns.md"
+        },
+        {
+          "path": "references/channels.md",
+          "sha256": "f16567fe8d6781d39f4632a91c2b2c690e0bc2f6227c870aad528ab3cb379590",
+          "git_blob_sha": "72ddfb8c1f25e6114b7d6e936c500c87bd8a56bd",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/references/channels.md"
+        },
+        {
+          "path": "references/voice-calibration.md",
+          "sha256": "e8401733fe2b48b98efc1e1866f40354dea355e7dd04bc3ccf51033272d5e83b",
+          "git_blob_sha": "037a7e4a602bcc400eb28a2f4be8732a7aa7731d",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/references/voice-calibration.md"
+        },
+        {
+          "path": "docs/voice-profiles.md",
+          "sha256": "d504eb8504c2415f33ffbdf7966663478e2771fe738635a2ca534e5dd1020595",
+          "git_blob_sha": "093c127c6ef1a547233c6d299fcab7e5013a5b9e",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/docs/voice-profiles.md"
+        },
+        {
+          "path": "examples/author-voice.example.md",
+          "sha256": "832473b60b3fba81f5740f75f57968c99dec22957e09f203bab3119e35a821d6",
+          "git_blob_sha": "072ab0aea635354c277991331fa528e3f1d34434",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/examples/author-voice.example.md"
+        },
+        {
+          "path": "examples/brand-voice.example.md",
+          "sha256": "e10b4798421bc19cd5dffc731543d66890f033832bef66cc3634fe9d222c48c9",
+          "git_blob_sha": "4470fc38815f39d777878e9ad21e7e29c0906a59",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/examples/brand-voice.example.md"
+        },
+        {
+          "path": "examples/voice-calibration.md",
+          "sha256": "9722cf1995b50e996a8a3f56452164bfded740b73ec896e74d06367b2b59ac6f",
+          "git_blob_sha": "10c1abfcdb3b8a540cb2744668d7df15e704fa11",
+          "source_url": "https://github.com/milock/humanizer/blob/ec66c203c0400481819fda9cb17a6f1c7977c975/examples/voice-calibration.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人写作与去 AI 味"
+  short_description: "中英文写作去 AI 味，整合开源规则并持续记录个人表达偏好"
+  default_prompt: "请使用 $ai-writing-style 按我的表达偏好审阅这段材料，保留事实和专业术语。"
